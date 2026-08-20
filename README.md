@@ -1,11 +1,11 @@
 # Zillow Clone — White-Label Real Estate Marketplace Platform by Miracuves
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxestate.mimeld.com)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxzillow.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/zillow-clone/)
-[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/zillow-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/zillow-clone/#features)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/zillow-clone/#features)
 
-**MXEstate** is a production-ready, white-label Zillow clone: a complete real estate marketplace with buyer, agent, and admin panels — delivered with **100% source code ownership** in **6 working days**.
+**mxzillow** is a production-ready, white-label Zillow clone: a complete real estate marketplace with buyer, agent, and admin panels — delivered with **100% source code ownership** in **6 working days**.
 
 > 🏘️ **See it running before you talk to anyone.** Live buyer app, agent dashboard, and admin console — demo credentials are printed on the [solution page](https://miracuves.com/zillow-clone#demo). No sales call required.
 
@@ -16,7 +16,7 @@
 | Environment | URL | What you can test |
 |---|---|---|
 | 📱 Buyer App | [mas.mimeld.com](https://mas.mimeld.com) | Search listings, save, schedule tours, mortgage |
-| 🌐 Web Search | [mxestate.mimeld.com](https://mxestate.mimeld.com) | Map search, filters, listings, schools, commute |
+| 🌐 Web Search | [mxzillow.mimeld.com](https://mxzillow.mimeld.com) | Map search, filters, listings, schools, commute |
 | 🏡 Agent Dashboard | [Solution page → Demo](https://miracuves.com/zillow-clone#demo) | Listings, leads, CRM, calendar, analytics |
 | 🛠️ Admin Console | [Solution page → Demo](https://miracuves.com/zillow-clone#demo) | Agents, listings, lead routing, analytics |
 
@@ -71,7 +71,7 @@ flowchart LR
 - ✅ 60 days post-launch support + 12 months of free updates
 - ✅ Documentation & handover
 
-**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/zillow-clone/#pricing) — no "contact us for quote" games.
+**Pricing:** from **$2,899**, transparent on the [solution page](https://miracuves.com/zillow-clone/#features) — no "contact us for quote" games.
 
 ## 🆚 Why Not Build From Scratch?
 
@@ -80,10 +80,12 @@ Custom real estate platforms run $80k–$350k and 5–10 months. A proven white-
 ## 📚 Resources
 
 - 📖 [Zillow Clone — Full Solution Page](https://miracuves.com/zillow-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Real Estate App Cost in 2026?](https://miracuves.com/zillow-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Zillow Clone Script in 2026](https://miracuves.com/zillow-clone/blog/) features, pricing & launch guide
-- 🧠 [Map-First Search: Why Polygon-Draw Wins for Property](https://miracuves.com/zillow-clone/blog/) lessons from Zillow & Redfin
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/zillow-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Real Estate App Cost in 2026?](https://miracuves.com/zillow-clone#features) pricing breakdown & what's included
+- 📝 [Best Zillow Clone Script in 2026](https://miracuves.com/zillow-clone#features) features, pricing & launch guide
+- 🧠 [Map-First Search: Why Polygon-Draw Wins for Property](https://miracuves.com/zillow-clone#features) lessons from Zillow & Redfin
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/zillow-clone#faq) every claim we make, verified
+- 💻 [Zillow Clone — Technical Stack](https://miracuves.com/zillow-clone#techstack) languages, databases, infra, payments, hosting
+- 🔄 [Zillow Clone — How It Works / User Flow](https://miracuves.com/zillow-clone#flow) step-by-step product walkthrough
 
 ## 🏢 About Miracuves
 
@@ -95,7 +97,7 @@ Custom real estate platforms run $80k–$350k and 5–10 months. A proven white-
 
 ### ⚠️ Note on This Repository
 
-This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/zillow-clone/#included). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
+This repository is a product overview. The full source code is delivered to clients on purchase — see [what’s included](https://miracuves.com/zillow-clone/#features). For a hands-on evaluation, use the live demos above; credentials are public on the solution page.
 
 *Keywords: zillow clone, zillow clone script, real estate, property marketplace, white label Zillow, agent CRM, Flutter real estate app, Node.js property*
 
@@ -106,9 +108,9 @@ This repository is a product overview. The full source code is delivered to clie
 TEMPLATE VARIABLE KEY — auto-generated from Netflix-Clone pattern
 ══════════════════════════════════════════════════
 {APP_NAME}        Zillow Clone
-{MX_NAME}         MXEstate
+{MX_NAME}         mxzillow
 {CATEGORY}        Real Estate Marketplace Platform
-{DEMO_WEB}        mxestate.mimeld.com
+{DEMO_WEB}        mxzillow.mimeld.com
 {PRICE}           $2,899
 {SLUG}            zillow-clone
 {SOLUTION_URL}    https://miracuves.com/zillow-clone/
