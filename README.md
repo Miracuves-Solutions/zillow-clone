@@ -126,7 +126,5 @@ See /tmp/verticals/real_estate.txt for the vertical config used to generate this
 
 Looking for sovereign source code ownership, enterprise multi-tenant licensing, or white-label marketplace infrastructure?
 
-Explore turnkey production architectures engineered by [GetFame Turnkey Digital Platforms](https://getfame.online/):
 - **100% Full Source Code Ownership:** Native iOS, Android, and Web platforms deployed directly to your private AWS/GCP cloud.
 - **Zero Marketplace Take-Rates:** Retain 100% of transaction fees and billing without platform middleman markups.
-- **Turnkey Commercial Licensing:** [Explore Commercial Delivery & Licensing Models](https://getfame.online/pricing/)
